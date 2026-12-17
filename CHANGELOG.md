@@ -12,6 +12,10 @@ LigaService eingemischt) und wurde als eigenständiges Addon ausgegliedert
 Einstellungen → Optionen → Anzeigen/Darstellung sichtbar aktiviert/
 deaktiviert werden kann.
 
+## Version 1.1.2
+
+- homepage in addon.json zeigt auf die umbenannte GitHub-Organisation (github.com/lmonext/...), damit der Update-Check im Addon-Manager Releases ohne Umweg über die alte Adresse findet (addon.json).
+
 ## Version 1.1.1
 
 - homepage in addon.json zeigt jetzt auf das offizielle Repo lmonext-org/lmonext_addon-teamvergleich (vorher henshingly/...), damit der Update-Check im Addon-Manager Releases findet.
